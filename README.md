@@ -1,9 +1,9 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,25,45&height=200&section=header&text=Hi%20there,%20I'm%20Sayuranga%20👋&fontSize=42&fontAlignY=38&animation=fadeIn" width="100%" />
 
-  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=480&lines=Full-Stack+Web+Developer;Building+Scalable+Web+Applications;Laravel+%2B+React+%2B+NestJS+Enthusiast">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=480&lines=Full-Stack+Web+Developer;Building+Scalable+Web+Applications;Laravel+%2B+React+%2B+NestJS+Enthusiast" alt="Typing SVG" />
-  </a>
+  <a href="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Web+Developer;Building+Scalable+Web+Applications;Laravel+%2B+React+%2B+NestJS+Enthusiast">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=0E75B6&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Web+Developer;Building+Scalable+Web+Applications;Laravel+%2B+React+%2B+NestJS+Enthusiast" alt="Typing SVG" />
+</a>
 
   <br><br>
 
@@ -70,10 +70,10 @@ Software Engineer with 2+ years of experience developing and maintaining web app
 
 ### 📊 GitHub Activity
 
-<div align="center">
+<!-- <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=wssfernando&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wssfernando&layout=compact&theme=tokyonight&hide_border=true" width="48%" alt="Top Languages" />
-</div>
+</div> -->
 
 <br>
 
